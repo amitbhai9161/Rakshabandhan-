@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakshabandhan - Bond of Love</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .sparkle {
+            animation: sparkle 2s linear infinite;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .gradient-text {
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d, #6bcf7f, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .rakhi-thread {
+            background: linear-gradient(90deg, #ff6b6b, #ffd93d, #ff6b6b);
+            height: 4px;
+            border-radius: 2px;
+            animation: shimmer 2s linear infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -200px 0; }
+            100% { background-position: 200px 0; }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-pink-100 via-orange-50 to-yellow-100 min-h-screen">
+    <!-- Header -->
+    <header class="text-center py-8 fade-in">
+        <div class="rakhi-thread w-32 mx-auto mb-6"></div>
+        <h1 class="text-5xl md:text-7xl font-bold gradient-text mb-4">रक्षाबंधन</h1>
+        <h2 class="text-2xl md:text-3xl text-orange-600 font-semibold">Rakshabandhan</h2>
+        <p class="text-lg text-gray-700 mt-2">A Sacred Bond of Love & Protection</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Rakhi SVG -->
+        <div class="text-center mb-12 floating">
+            <svg width="200" height="200" viewBox="0 0 200 200" class="mx-auto">
+                <!-- Rakhi Base -->
+                <circle cx="100" cy="100" r="80" fill="#ff6b6b" opacity="0.2"/>
+                <circle cx="100" cy="100" r="60" fill="#ffd93d" opacity="0.3"/>
+                <circle cx="100" cy="100" r="40" fill="#ff6b6b" opacity="0.4"/>
+                
+                <!-- Center Design -->
+                <circle cx="100" cy="100" r="25" fill="#ff4757" class="sparkle"/>
+                <circle cx="100" cy="100" r="15" fill="#ffd93d"/>
+                
+                <!-- Decorative Elements -->
+                <path d="M100 75 L110 85 L100 95 L90 85 Z" fill="#ff6b6b"/>
+                <path d="M100 105 L110 115 L100 125 L90 115 Z" fill="#ff6b6b"/>
+                <path d="M75 100 L85 110 L95 100 L85 90 Z" fill="#ff6b6b"/>
+                <path d="M105 100 L115 110 L125 100 L115 90 Z" fill="#ff6b6b"/>
+                
+                <!-- Threads -->
+                <line x1="20" y1="100" x2="80" y2="100" stroke="#ff6b6b" stroke-width="6" stroke-linecap="round"/>
+                <line x1="120" y1="100" x2="180" y2="100" stroke="#ff6b6b" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <!-- Message Section -->
+        <div class="bg-white/70 backdrop-blur-sm rounded-3xl p-8 mb-8 shadow-xl fade-in max-w-4xl mx-auto">
+            <h3 class="text-3xl font-bold text-center text-orange-600 mb-6">💝 The Sacred Bond 💝</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="text-center">
+                    <div class="text-6xl mb-4">👧</div>
+                    <h4 class="text-xl font-semibold text-pink-600 mb-3">Sister's Love</h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        A sister's love is pure and true,<br>
+                        She ties the rakhi with prayers for you.<br>
+                        May you be blessed with joy and light,<br>
+                        Protected always, day and night.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="text-6xl mb-4">👦</div>
+                    <h4 class="text-xl font-semibold text-blue-600 mb-3">Brother's Promise</h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        A brother's promise, strong and true,<br>
+                        To stand by you in all you do.<br>
+                        Through every storm and sunny day,<br>
+                        I'll be your shield in every way.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Music Section -->
+        <div class="bg-gradient-to-r from-orange-200 to-pink-200 rounded-3xl p-8 mb-8 shadow-xl fade-in max-w-2xl mx-auto">
+            <h3 class="text-2xl font-bold text-center text-orange-700 mb-6">🎵 Rakshabandhan Song 🎵</h3>
+            <div class="text-center">
+                <div class="bg-white/50 rounded-2xl p-6 mb-4">
+                    <p class="text-lg text-gray-800 italic leading-relaxed">
+                        "भैया मेरे राखी के बंधन को निभाना<br>
+                        मेरी लाज और मान सदा ही रखना<br>
+                        Bhaiya mere rakhi ke bandhan ko nibhana<br>
+                        Meri laaj aur maan sada hi rakhna"
+                    </p>
+                </div>
+                <button id="playButton" class="bg-gradient-to-r from-pink-500 to-orange-500 hover:from-pink-600 hover:to-orange-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
+                    🎵 Play Traditional Song 🎵
+                </button>
+                <p class="text-sm text-gray-600 mt-4">
+                    Note: This is a demo version. Audio playback is not supported in this environment.
+                </p>
+            </div>
+        </div>
+
+        <!-- Wishes Section -->
+        <div class="bg-white/70 backdrop-blur-sm rounded-3xl p-8 shadow-xl fade-in max-w-4xl mx-auto">
+            <h3 class="text-3xl font-bold text-center text-orange-600 mb-8">🌟 Rakshabandhan Wishes 🌟</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center p-6 bg-gradient-to-br from-pink-100 to-orange-100 rounded-2xl">
+                    <div class="text-4xl mb-3">🎁</div>
+                    <h4 class="font-semibold text-pink-600 mb-2">Blessings</h4>
+                    <p class="text-sm text-gray-700">May this Rakhi bring happiness, prosperity, and endless joy to your life.</p>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-br from-yellow-100 to-orange-100 rounded-2xl">
+                    <div class="text-4xl mb-3">🛡️</div>
+                    <h4 class="font-semibold text-orange-600 mb-2">Protection</h4>
+                    <p class="text-sm text-gray-700">May the sacred thread protect you from all harm and bring you success.</p>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-br from-orange-100 to-red-100 rounded-2xl">
+                    <div class="text-4xl mb-3">❤️</div>
+                    <h4 class="font-semibold text-red-600 mb-2">Love</h4>
+                    <p class="text-sm text-gray-700">May the bond of love between siblings grow stronger with each passing year.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Elements -->
+        <div class="text-center mt-12">
+            <button id="celebrateButton" class="bg-gradient-to-r from-yellow-400 to-orange-500 hover:from-yellow-500 hover:to-orange-600 text-white font-bold py-4 px-8 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300 text-lg">
+                🎉 Celebrate Rakshabandhan 🎉
+            </button>
+        </div>
+
+        <!-- Celebration Animation Container -->
+        <div id="celebration" class="fixed inset-0 pointer-events-none z-50 hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-8xl animate-bounce">🎊</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 mt-12">
+        <div class="rakhi-thread w-24 mx-auto mb-4"></div>
+        <p class="text-gray-600">Happy Rakshabandhan! May the bond of love remain forever strong. 💕</p>
+    </footer>
+
+    <script>
+        // Play button functionality
+        document.getElementById('playButton').addEventListener('click', function() {
+            this.innerHTML = '🎵 Playing... 🎵';
+            this.classList.add('animate-pulse');
+            
+            // Simulate song playing
+            setTimeout(() => {
+                this.innerHTML = '🎵 Song Complete 🎵';
+                this.classList.remove('animate-pulse');
+                
+                setTimeout(() => {
+                    this.innerHTML = '🎵 Play Traditional Song 🎵';
+                }, 2000);
+            }, 3000);
+        });
+
+        // Celebration button functionality
+        document.getElementById('celebrateButton').addEventListener('click', function() {
+            const celebration = document.getElementById('celebration');
+            celebration.classList.remove('hidden');
+            
+            // Create floating hearts and sparkles
+            for (let i = 0; i < 20; i++) {
+                createFloatingElement();
+            }
+            
+            setTimeout(() => {
+                celebration.classList.add('hidden');
+            }, 3000);
+        });
+
+        function createFloatingElement() {
+            const element = document.createElement('div');
+            const symbols = ['💖', '✨', '🎊', '🌟', '💝', '🎁'];
+            element.innerHTML = symbols[Math.floor(Math.random() * symbols.length)];
+            element.className = 'absolute text-4xl pointer-events-none';
+            element.style.left = Math.random() * 100 + '%';
+            element.style.top = Math.random() * 100 + '%';
+            element.style.animation = 'float 2s ease-out forwards';
+            
+            document.getElementById('celebration').appendChild(element);
+            
+            setTimeout(() => {
+                element.remove();
+            }, 2000);
+        }
+
+        // Add sparkle effect to rakhi on hover
+        document.querySelector('svg').addEventListener('mouseenter', function() {
+            this.style.transform = 'scale(1.1)';
+            this.style.transition = 'transform 0.3s ease';
+        });
+
+        document.querySelector('svg').addEventListener('mouseleave', function() {
+            this.style.transform = 'scale(1)';
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96c03242c49b6f7a',t:'MTc1NDY2ODUwOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
